@@ -6,7 +6,7 @@
   
 2. 実行環境のインストール  
 [[2.1 下準備|2.1 下準備]]  
-[[2.1 Docker環境の構築|2.1 Docker環境の構築]]
+[[2.2 Docker環境の構築|2.2 Docker環境の構築]]
   
 3. コードの概要  
 [[3.1 collect_data.py|3.1 collect_data.py]] 
